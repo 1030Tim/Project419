@@ -4,13 +4,14 @@ import pandas as pd
 import numpy as np
 import math
 import time
+#mail = eval(input("please enter your gmail"))
 global count
 try:
     df = pd.read_csv("data.csv",encoding = False)
     count = df.shape[0]
 
 except:
-    df = pd.DataFrame(columns=["neck_angle","neck_angle","knee_angle","knee_mode",
+    df = pd.DataFrame(columns=["neck_angle","neck_mode","knee_angle","knee_mode",
                                "timestamp","shldr_diff","hip_diff"
                                ,"angle_l_leg","angle_r_leg"
                                ,"angle_l_arm","angle_r_arm"])
